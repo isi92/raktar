@@ -1,0 +1,6 @@
+{
+  "appId": "hu.raktar.kezelo",
+  "appName": "Raktárkezelő",
+  "webDir": "www",
+  "android": { "backgroundColor": "#192e50" }
+}
