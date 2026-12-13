@@ -24,4 +24,6 @@ Az adatok a telefonon maradnak, internet nélkül működik.
 
 ## Az app módosítása
 
-Csak a `www/index.html` fájlt kell cserélni, majd újra feltölteni – a GitHub új APK-t épít.
+Csak a www/index.html fájlt kell cserélni – a GitHub új APK-t épít.
+
+v2
